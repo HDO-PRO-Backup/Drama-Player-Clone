@@ -1,3 +1,7 @@
+> **Mirror backup of [HDO-PRO/Drama-Player-Clone](https://github.com/HDO-PRO/Drama-Player-Clone)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🎭 Drama Player
 
 A lightweight Android media player application commonly associated with drama and entertainment streaming platforms.
